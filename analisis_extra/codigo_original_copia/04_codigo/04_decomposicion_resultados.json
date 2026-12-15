@@ -1,0 +1,681 @@
+{
+ "decomposition": [
+  {
+   "drug": "Fluoxetine",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.968,
+   "n_targets": 15,
+   "full_rho": -0.259,
+   "full_p_spin": 0.2214,
+   "full_p_smash": 0.2118,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.548,
+   "without_dominant_p_spin": 0.0039,
+   "without_dominant_p_smash": 0.0258,
+   "p_random_pharmacology_rho_le_obs": 0.5756
+  },
+  {
+   "drug": "Sertraline",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.991,
+   "n_targets": 11,
+   "full_rho": -0.177,
+   "full_p_spin": 0.395,
+   "full_p_smash": 0.3101,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.48,
+   "without_dominant_p_spin": 0.0101,
+   "without_dominant_p_smash": 0.0002,
+   "p_random_pharmacology_rho_le_obs": 0.6193
+  },
+  {
+   "drug": "Paroxetine",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.999,
+   "n_targets": 8,
+   "full_rho": -0.14,
+   "full_p_spin": 0.499,
+   "full_p_smash": 0.4469,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.191,
+   "without_dominant_p_spin": 0.3294,
+   "without_dominant_p_smash": 0.215,
+   "p_random_pharmacology_rho_le_obs": 0.6493
+  },
+  {
+   "drug": "Citalopram",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.991,
+   "n_targets": 8,
+   "full_rho": -0.209,
+   "full_p_spin": 0.3256,
+   "full_p_smash": 0.2699,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.625,
+   "without_dominant_p_spin": 0.0028,
+   "without_dominant_p_smash": 0.0154,
+   "p_random_pharmacology_rho_le_obs": 0.5744
+  },
+  {
+   "drug": "Escitalopram",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.999,
+   "n_targets": 6,
+   "full_rho": -0.144,
+   "full_p_spin": 0.4878,
+   "full_p_smash": 0.4245,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.398,
+   "without_dominant_p_spin": 0.0248,
+   "without_dominant_p_smash": 0.0788,
+   "p_random_pharmacology_rho_le_obs": 0.628
+  },
+  {
+   "drug": "Venlafaxine",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.929,
+   "n_targets": 7,
+   "full_rho": -0.278,
+   "full_p_spin": 0.1639,
+   "full_p_smash": 0.1656,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.428,
+   "without_dominant_p_spin": 0.0214,
+   "without_dominant_p_smash": 0.028,
+   "p_random_pharmacology_rho_le_obs": 0.5904
+  },
+  {
+   "drug": "Duloxetine",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.901,
+   "n_targets": 11,
+   "full_rho": -0.012,
+   "full_p_spin": 0.9388,
+   "full_p_smash": 0.9274,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": 0.133,
+   "without_dominant_p_spin": 0.5115,
+   "without_dominant_p_smash": 0.5063,
+   "p_random_pharmacology_rho_le_obs": 0.8881
+  },
+  {
+   "drug": "Amitriptyline",
+   "dominant_target": "H1",
+   "corr_drugmap_vs_dominant": 0.74,
+   "n_targets": 16,
+   "full_rho": -0.503,
+   "full_p_spin": 0.0066,
+   "full_p_smash": 0.0604,
+   "dominant_only_rho": -0.611,
+   "dominant_only_p_spin": 0.0027,
+   "dominant_only_p_smash": 0.067,
+   "without_dominant_rho": -0.433,
+   "without_dominant_p_spin": 0.0176,
+   "without_dominant_p_smash": 0.0468,
+   "p_random_pharmacology_rho_le_obs": 0.4607
+  },
+  {
+   "drug": "Nortriptyline",
+   "dominant_target": "NET",
+   "corr_drugmap_vs_dominant": 0.565,
+   "n_targets": 4,
+   "full_rho": -0.39,
+   "full_p_spin": 0.0295,
+   "full_p_smash": 0.149,
+   "dominant_only_rho": 0.24,
+   "dominant_only_p_spin": 0.2559,
+   "dominant_only_p_smash": 0.2771,
+   "without_dominant_rho": -0.589,
+   "without_dominant_p_spin": 0.0029,
+   "without_dominant_p_smash": 0.0986,
+   "p_random_pharmacology_rho_le_obs": 0.4461
+  },
+  {
+   "drug": "Clomipramine",
+   "dominant_target": "SERT",
+   "corr_drugmap_vs_dominant": 0.965,
+   "n_targets": 14,
+   "full_rho": -0.181,
+   "full_p_spin": 0.3856,
+   "full_p_smash": 0.2951,
+   "dominant_only_rho": -0.132,
+   "dominant_only_p_spin": 0.5213,
+   "dominant_only_p_smash": 0.4635,
+   "without_dominant_rho": -0.268,
+   "without_dominant_p_spin": 0.137,
+   "without_dominant_p_smash": 0.1764,
+   "p_random_pharmacology_rho_le_obs": 0.7222
+  },
+  {
+   "drug": "Mirtazapine",
+   "dominant_target": "H1",
+   "corr_drugmap_vs_dominant": 0.919,
+   "n_targets": 12,
+   "full_rho": -0.575,
+   "full_p_spin": 0.0026,
+   "full_p_smash": 0.106,
+   "dominant_only_rho": -0.611,
+   "dominant_only_p_spin": 0.0027,
+   "dominant_only_p_smash": 0.067,
+   "without_dominant_rho": -0.179,
+   "without_dominant_p_spin": 0.3549,
+   "without_dominant_p_smash": 0.4859,
+   "p_random_pharmacology_rho_le_obs": 0.0987
+  },
+  {
+   "drug": "Bupropion",
+   "dominant_target": "DAT",
+   "corr_drugmap_vs_dominant": 0.985,
+   "n_targets": 4,
+   "full_rho": -0.511,
+   "full_p_spin": 0.0067,
+   "full_p_smash": 0.0002,
+   "dominant_only_rho": -0.483,
+   "dominant_only_p_spin": 0.0086,
+   "dominant_only_p_smash": 0.0002,
+   "without_dominant_rho": -0.4,
+   "without_dominant_p_spin": 0.0259,
+   "without_dominant_p_smash": 0.1618,
+   "p_random_pharmacology_rho_le_obs": 0.2553
+  },
+  {
+   "drug": "Ketamine",
+   "dominant_target": "NMDA",
+   "corr_drugmap_vs_dominant": 1.0,
+   "n_targets": 1,
+   "full_rho": -0.247,
+   "full_p_spin": 0.1131,
+   "full_p_smash": 0.0282,
+   "dominant_only_rho": -0.247,
+   "dominant_only_p_spin": 0.1131,
+   "dominant_only_p_smash": 0.0282,
+   "without_dominant_rho": null,
+   "without_dominant_p_spin": null,
+   "without_dominant_p_smash": null,
+   "p_random_pharmacology_rho_le_obs": 0.5374
+  },
+  {
+   "drug": "Psilocin",
+   "dominant_target": "5-HT1A",
+   "corr_drugmap_vs_dominant": 0.913,
+   "n_targets": 3,
+   "full_rho": -0.55,
+   "full_p_spin": 0.003,
+   "full_p_smash": 0.034,
+   "dominant_only_rho": -0.532,
+   "dominant_only_p_spin": 0.0051,
+   "dominant_only_p_smash": 0.0182,
+   "without_dominant_rho": -0.526,
+   "without_dominant_p_spin": 0.0049,
+   "without_dominant_p_smash": 0.0414,
+   "p_random_pharmacology_rho_le_obs": 0.136
+  }
+ ],
+ "weighting_variants": {
+  "z (primary)": {
+   "Fluoxetine": {
+    "rho": -0.259,
+    "p_spin": 0.2214,
+    "q_spin": 0.3875
+   },
+   "Sertraline": {
+    "rho": -0.177,
+    "p_spin": 0.395,
+    "q_spin": 0.5027
+   },
+   "Paroxetine": {
+    "rho": -0.14,
+    "p_spin": 0.499,
+    "q_spin": 0.5374
+   },
+   "Citalopram": {
+    "rho": -0.209,
+    "p_spin": 0.3256,
+    "q_spin": 0.5027
+   },
+   "Escitalopram": {
+    "rho": -0.144,
+    "p_spin": 0.4878,
+    "q_spin": 0.5374
+   },
+   "Venlafaxine": {
+    "rho": -0.278,
+    "p_spin": 0.1639,
+    "q_spin": 0.3278
+   },
+   "Duloxetine": {
+    "rho": -0.012,
+    "p_spin": 0.9388,
+    "q_spin": 0.9388
+   },
+   "Amitriptyline": {
+    "rho": -0.503,
+    "p_spin": 0.0066,
+    "q_spin": 0.0235
+   },
+   "Nortriptyline": {
+    "rho": -0.39,
+    "p_spin": 0.0295,
+    "q_spin": 0.0826
+   },
+   "Clomipramine": {
+    "rho": -0.181,
+    "p_spin": 0.3856,
+    "q_spin": 0.5027
+   },
+   "Mirtazapine": {
+    "rho": -0.575,
+    "p_spin": 0.0026,
+    "q_spin": 0.021
+   },
+   "Bupropion": {
+    "rho": -0.511,
+    "p_spin": 0.0067,
+    "q_spin": 0.0235
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.2639
+   },
+   "Psilocin": {
+    "rho": -0.55,
+    "p_spin": 0.003,
+    "q_spin": 0.021
+   }
+  },
+  "rank density": {
+   "Fluoxetine": {
+    "rho": -0.211,
+    "p_spin": 0.3179,
+    "q_spin": 0.5563
+   },
+   "Sertraline": {
+    "rho": -0.15,
+    "p_spin": 0.4687,
+    "q_spin": 0.5625
+   },
+   "Paroxetine": {
+    "rho": -0.132,
+    "p_spin": 0.5223,
+    "q_spin": 0.5625
+   },
+   "Citalopram": {
+    "rho": -0.175,
+    "p_spin": 0.4035,
+    "q_spin": 0.5625
+   },
+   "Escitalopram": {
+    "rho": -0.132,
+    "p_spin": 0.5213,
+    "q_spin": 0.5625
+   },
+   "Venlafaxine": {
+    "rho": -0.22,
+    "p_spin": 0.2912,
+    "q_spin": 0.5563
+   },
+   "Duloxetine": {
+    "rho": -0.038,
+    "p_spin": 0.8228,
+    "q_spin": 0.8228
+   },
+   "Amitriptyline": {
+    "rho": -0.492,
+    "p_spin": 0.0082,
+    "q_spin": 0.0298
+   },
+   "Nortriptyline": {
+    "rho": -0.376,
+    "p_spin": 0.0357,
+    "q_spin": 0.1
+   },
+   "Clomipramine": {
+    "rho": -0.186,
+    "p_spin": 0.383,
+    "q_spin": 0.5625
+   },
+   "Mirtazapine": {
+    "rho": -0.559,
+    "p_spin": 0.003,
+    "q_spin": 0.0224
+   },
+   "Bupropion": {
+    "rho": -0.493,
+    "p_spin": 0.0085,
+    "q_spin": 0.0298
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.2639
+   },
+   "Psilocin": {
+    "rho": -0.551,
+    "p_spin": 0.0032,
+    "q_spin": 0.0224
+   }
+  },
+  "min-max": {
+   "Fluoxetine": {
+    "rho": -0.26,
+    "p_spin": 0.22,
+    "q_spin": 0.385
+   },
+   "Sertraline": {
+    "rho": -0.165,
+    "p_spin": 0.4265,
+    "q_spin": 0.5418
+   },
+   "Paroxetine": {
+    "rho": -0.139,
+    "p_spin": 0.5031,
+    "q_spin": 0.5418
+   },
+   "Citalopram": {
+    "rho": -0.207,
+    "p_spin": 0.3279,
+    "q_spin": 0.5101
+   },
+   "Escitalopram": {
+    "rho": -0.144,
+    "p_spin": 0.4878,
+    "q_spin": 0.5418
+   },
+   "Venlafaxine": {
+    "rho": -0.284,
+    "p_spin": 0.1575,
+    "q_spin": 0.315
+   },
+   "Duloxetine": {
+    "rho": -0.027,
+    "p_spin": 0.8662,
+    "q_spin": 0.8662
+   },
+   "Amitriptyline": {
+    "rho": -0.503,
+    "p_spin": 0.0068,
+    "q_spin": 0.0245
+   },
+   "Nortriptyline": {
+    "rho": -0.434,
+    "p_spin": 0.014,
+    "q_spin": 0.0392
+   },
+   "Clomipramine": {
+    "rho": -0.182,
+    "p_spin": 0.3833,
+    "q_spin": 0.5366
+   },
+   "Mirtazapine": {
+    "rho": -0.587,
+    "p_spin": 0.0026,
+    "q_spin": 0.021
+   },
+   "Bupropion": {
+    "rho": -0.509,
+    "p_spin": 0.007,
+    "q_spin": 0.0245
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.2639
+   },
+   "Psilocin": {
+    "rho": -0.553,
+    "p_spin": 0.003,
+    "q_spin": 0.021
+   }
+  },
+  "raw density (unscaled)": {
+   "Fluoxetine": {
+    "rho": -0.193,
+    "p_spin": 0.3668,
+    "q_spin": 0.4591
+   },
+   "Sertraline": {
+    "rho": -0.213,
+    "p_spin": 0.3016,
+    "q_spin": 0.4591
+   },
+   "Paroxetine": {
+    "rho": -0.139,
+    "p_spin": 0.5026,
+    "q_spin": 0.5125
+   },
+   "Citalopram": {
+    "rho": -0.178,
+    "p_spin": 0.3935,
+    "q_spin": 0.4591
+   },
+   "Escitalopram": {
+    "rho": -0.136,
+    "p_spin": 0.5125,
+    "q_spin": 0.5125
+   },
+   "Venlafaxine": {
+    "rho": -0.234,
+    "p_spin": 0.2642,
+    "q_spin": 0.4591
+   },
+   "Duloxetine": {
+    "rho": -0.208,
+    "p_spin": 0.3252,
+    "q_spin": 0.4591
+   },
+   "Amitriptyline": {
+    "rho": -0.363,
+    "p_spin": 0.0586,
+    "q_spin": 0.2051
+   },
+   "Nortriptyline": {
+    "rho": -0.438,
+    "p_spin": 0.0182,
+    "q_spin": 0.0849
+   },
+   "Clomipramine": {
+    "rho": -0.193,
+    "p_spin": 0.3691,
+    "q_spin": 0.4591
+   },
+   "Mirtazapine": {
+    "rho": -0.213,
+    "p_spin": 0.2278,
+    "q_spin": 0.4591
+   },
+   "Bupropion": {
+    "rho": -0.471,
+    "p_spin": 0.0108,
+    "q_spin": 0.0756
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.3167
+   },
+   "Psilocin": {
+    "rho": -0.482,
+    "p_spin": 0.0101,
+    "q_spin": 0.0756
+   }
+  },
+  "z, NET and DAT masked": {
+   "Fluoxetine": {
+    "rho": -0.261,
+    "p_spin": 0.2206,
+    "q_spin": 0.3861
+   },
+   "Sertraline": {
+    "rho": -0.142,
+    "p_spin": 0.4941,
+    "q_spin": 0.4941
+   },
+   "Paroxetine": {
+    "rho": -0.144,
+    "p_spin": 0.4896,
+    "q_spin": 0.4941
+   },
+   "Citalopram": {
+    "rho": -0.202,
+    "p_spin": 0.3419,
+    "q_spin": 0.4941
+   },
+   "Escitalopram": {
+    "rho": -0.145,
+    "p_spin": 0.4864,
+    "q_spin": 0.4941
+   },
+   "Venlafaxine": {
+    "rho": -0.294,
+    "p_spin": 0.15,
+    "q_spin": 0.3
+   },
+   "Duloxetine": {
+    "rho": -0.173,
+    "p_spin": 0.414,
+    "q_spin": 0.4941
+   },
+   "Amitriptyline": {
+    "rho": -0.525,
+    "p_spin": 0.005,
+    "q_spin": 0.014
+   },
+   "Nortriptyline": {
+    "rho": -0.588,
+    "p_spin": 0.0029,
+    "q_spin": 0.0126
+   },
+   "Clomipramine": {
+    "rho": -0.187,
+    "p_spin": 0.37,
+    "q_spin": 0.4941
+   },
+   "Mirtazapine": {
+    "rho": -0.575,
+    "p_spin": 0.0026,
+    "q_spin": 0.0126
+   },
+   "Bupropion": {
+    "rho": -0.551,
+    "p_spin": 0.0036,
+    "q_spin": 0.0126
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.2639
+   },
+   "Psilocin": {
+    "rho": -0.55,
+    "p_spin": 0.003,
+    "q_spin": 0.0126
+   }
+  },
+  "corrected calibrations": {
+   "Fluoxetine": {
+    "rho": -0.259,
+    "p_spin": 0.2214,
+    "q_spin": 0.3875
+   },
+   "Sertraline": {
+    "rho": -0.177,
+    "p_spin": 0.395,
+    "q_spin": 0.5027
+   },
+   "Paroxetine": {
+    "rho": -0.14,
+    "p_spin": 0.499,
+    "q_spin": 0.5374
+   },
+   "Citalopram": {
+    "rho": -0.209,
+    "p_spin": 0.3256,
+    "q_spin": 0.5027
+   },
+   "Escitalopram": {
+    "rho": -0.144,
+    "p_spin": 0.4878,
+    "q_spin": 0.5374
+   },
+   "Venlafaxine": {
+    "rho": -0.278,
+    "p_spin": 0.1639,
+    "q_spin": 0.3278
+   },
+   "Duloxetine": {
+    "rho": -0.012,
+    "p_spin": 0.9388,
+    "q_spin": 0.9388
+   },
+   "Amitriptyline": {
+    "rho": -0.503,
+    "p_spin": 0.0066,
+    "q_spin": 0.0241
+   },
+   "Nortriptyline": {
+    "rho": -0.387,
+    "p_spin": 0.0314,
+    "q_spin": 0.0879
+   },
+   "Clomipramine": {
+    "rho": -0.181,
+    "p_spin": 0.3856,
+    "q_spin": 0.5027
+   },
+   "Mirtazapine": {
+    "rho": -0.569,
+    "p_spin": 0.0027,
+    "q_spin": 0.021
+   },
+   "Bupropion": {
+    "rho": -0.509,
+    "p_spin": 0.0069,
+    "q_spin": 0.0241
+   },
+   "Ketamine": {
+    "rho": -0.247,
+    "p_spin": 0.1131,
+    "q_spin": 0.2639
+   },
+   "Psilocin": {
+    "rho": -0.55,
+    "p_spin": 0.003,
+    "q_spin": 0.021
+   }
+  }
+ },
+ "corrected_calibration_occupancies": {
+  "MIRTAZAPINE": {
+   "NET": 0.004,
+   "H1": 0.85,
+   "5-HT2A": 0.328
+  },
+  "BUPROPION": {
+   "SERT": 0.028,
+   "NET": 0.036,
+   "DAT": 0.26,
+   "H1": 0.038
+  },
+  "NORTRIPTYLINE": {
+   "SERT": 0.023,
+   "NET": 0.6,
+   "DAT": 0.004,
+   "H1": 0.665
+  }
+ }
+}

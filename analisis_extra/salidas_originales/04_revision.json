@@ -1,0 +1,655 @@
+{
+ "variants": {
+  "primary (with vortioxetine)": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 1,
+    "SERTRALINE": 1,
+    "PAROXETINE": 1,
+    "CITALOPRAM": 1,
+    "ESCITALOPRAM": 1,
+    "VENLAFAXINE": 1,
+    "DULOXETINE": 1,
+    "AMITRIPTYLINE": 4,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 1,
+    "MIRTAZAPINE": 5,
+    "VORTIOXETINE": 1,
+    "BUPROPION": 2,
+    "KETAMINE": 3,
+    "PSILOCIN": 6
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.2585583269911183,
+     "p_spin": 0.22137786221377861
+    },
+    "SERTRALINE": {
+     "rho": -0.1767114270842886,
+     "p_spin": 0.39616038396160386
+    },
+    "PAROXETINE": {
+     "rho": -0.14101793295514412,
+     "p_spin": 0.49555044495550443
+    },
+    "CITALOPRAM": {
+     "rho": -0.20856834778030045,
+     "p_spin": 0.32556744325567444
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14439640806790272,
+     "p_spin": 0.48775122487751227
+    },
+    "VENLAFAXINE": {
+     "rho": -0.22807570125622864,
+     "p_spin": 0.23257674232576742
+    },
+    "DULOXETINE": {
+     "rho": -0.019545528335959336,
+     "p_spin": 0.904009599040096
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.5033927918010309,
+     "p_spin": 0.0065993400659934
+    },
+    "NORTRIPTYLINE": {
+     "rho": -0.3898225832082984,
+     "p_spin": 0.029497050294970503
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.18058617537745242,
+     "p_spin": 0.3855614438556144
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.5748561297793822,
+     "p_spin": 0.0025997400259974
+    },
+    "VORTIOXETINE": {
+     "rho": -0.4293908256306067,
+     "p_spin": 0.0374962503749625
+    },
+    "BUPROPION": {
+     "rho": -0.5107223649270156,
+     "p_spin": 0.0066993300669933005
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.5504814816494797,
+     "p_spin": 0.0029997000299970002
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "PET targets only": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 3,
+    "SERTRALINE": 3,
+    "PAROXETINE": 3,
+    "CITALOPRAM": 3,
+    "ESCITALOPRAM": 3,
+    "VENLAFAXINE": 3,
+    "DULOXETINE": 3,
+    "AMITRIPTYLINE": 5,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 3,
+    "MIRTAZAPINE": 1,
+    "VORTIOXETINE": 3,
+    "BUPROPION": 4,
+    "KETAMINE": 6,
+    "PSILOCIN": 2
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.17993720275692254,
+     "p_spin": 0.393960603939606
+    },
+    "SERTRALINE": {
+     "rho": -0.17470724693265213,
+     "p_spin": 0.39956004399560047
+    },
+    "PAROXETINE": {
+     "rho": -0.1330202997786139,
+     "p_spin": 0.5194480551944806
+    },
+    "CITALOPRAM": {
+     "rho": -0.1475267465904587,
+     "p_spin": 0.4771522847715228
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.13678052349168418,
+     "p_spin": 0.5091490850914908
+    },
+    "VENLAFAXINE": {
+     "rho": -0.20389192742648204,
+     "p_spin": 0.29987001299870014
+    },
+    "DULOXETINE": {
+     "rho": -0.013055802130660337,
+     "p_spin": 0.9358064193580642
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.17146238383000265,
+     "p_spin": 0.33436656334366566
+    },
+    "NORTRIPTYLINE": {
+     "rho": 0.22192954879121016,
+     "p_spin": 0.2812718728127187
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.15934186577010598,
+     "p_spin": 0.4453554644535546
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.15653601355781496,
+     "p_spin": 0.3561643835616438
+    },
+    "VORTIOXETINE": {
+     "rho": -0.22086065271033742,
+     "p_spin": 0.29987001299870014
+    },
+    "BUPROPION": {
+     "rho": -0.434162683134503,
+     "p_spin": 0.016998300169983
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.4086427892036654,
+     "p_spin": 0.033996600339966
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "median Ki": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 1,
+    "SERTRALINE": 1,
+    "PAROXETINE": 1,
+    "CITALOPRAM": 1,
+    "ESCITALOPRAM": 1,
+    "VENLAFAXINE": 1,
+    "DULOXETINE": 1,
+    "AMITRIPTYLINE": 4,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 1,
+    "MIRTAZAPINE": 6,
+    "VORTIOXETINE": 1,
+    "BUPROPION": 2,
+    "KETAMINE": 3,
+    "PSILOCIN": 5
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.23210314898951712,
+     "p_spin": 0.27617238276172384
+    },
+    "SERTRALINE": {
+     "rho": -0.18514807115117732,
+     "p_spin": 0.37166283371662834
+    },
+    "PAROXETINE": {
+     "rho": -0.1449308561083391,
+     "p_spin": 0.48305169483051696
+    },
+    "CITALOPRAM": {
+     "rho": -0.2108588393821707,
+     "p_spin": 0.3203679632036796
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14561800358890017,
+     "p_spin": 0.48385161483851613
+    },
+    "VENLAFAXINE": {
+     "rho": -0.25571429991879613,
+     "p_spin": 0.15878412158784122
+    },
+    "DULOXETINE": {
+     "rho": -0.01519359429240589,
+     "p_spin": 0.9277072292770723
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.5015985733795658,
+     "p_spin": 0.006999300069993001
+    },
+    "NORTRIPTYLINE": {
+     "rho": -0.3898225832082984,
+     "p_spin": 0.029497050294970503
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.18155963430824726,
+     "p_spin": 0.38446155384461556
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.5840371836168787,
+     "p_spin": 0.0025997400259974
+    },
+    "VORTIOXETINE": {
+     "rho": -0.4293908256306067,
+     "p_spin": 0.0374962503749625
+    },
+    "BUPROPION": {
+     "rho": -0.5106841900669844,
+     "p_spin": 0.0065993400659934
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.5422357118827469,
+     "p_spin": 0.0033996600339966003
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "human Ki only": {
+   "ari": 0.7295081967213115,
+   "clusters": {
+    "FLUOXETINE": 3,
+    "SERTRALINE": 3,
+    "PAROXETINE": 3,
+    "CITALOPRAM": 3,
+    "ESCITALOPRAM": 3,
+    "VENLAFAXINE": 4,
+    "DULOXETINE": 4,
+    "AMITRIPTYLINE": 1,
+    "CLOMIPRAMINE": 3,
+    "MIRTAZAPINE": 2,
+    "VORTIOXETINE": 5,
+    "BUPROPION": 6
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.2538055569172376,
+     "p_spin": 0.2343765623437656
+    },
+    "SERTRALINE": {
+     "rho": -0.17678777680435095,
+     "p_spin": 0.394960503949605
+    },
+    "PAROXETINE": {
+     "rho": -0.14101793295514412,
+     "p_spin": 0.49555044495550443
+    },
+    "CITALOPRAM": {
+     "rho": -0.2004561900236767,
+     "p_spin": 0.34456554344565543
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14439640806790272,
+     "p_spin": 0.48775122487751227
+    },
+    "VENLAFAXINE": {
+     "rho": -0.09558984951805112,
+     "p_spin": 0.6118388161183882
+    },
+    "DULOXETINE": {
+     "rho": -0.007883108596436724,
+     "p_spin": 0.9592040795920408
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.5097870808562519,
+     "p_spin": 0.006199380061993801
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.18119697313795116,
+     "p_spin": 0.3852614738526147
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.5661331742622597,
+     "p_spin": 0.0026997300269973002
+    },
+    "VORTIOXETINE": {
+     "rho": -0.4293908256306067,
+     "p_spin": 0.0374962503749625
+    },
+    "BUPROPION": {
+     "rho": -0.5107223649270156,
+     "p_spin": 0.0066993300669933005
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "min-max scaling": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 1,
+    "SERTRALINE": 1,
+    "PAROXETINE": 1,
+    "CITALOPRAM": 1,
+    "ESCITALOPRAM": 1,
+    "VENLAFAXINE": 1,
+    "DULOXETINE": 1,
+    "AMITRIPTYLINE": 4,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 1,
+    "MIRTAZAPINE": 5,
+    "VORTIOXETINE": 1,
+    "BUPROPION": 2,
+    "KETAMINE": 3,
+    "PSILOCIN": 6
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.26035254541258335,
+     "p_spin": 0.21997800219978003
+    },
+    "SERTRALINE": {
+     "rho": -0.16785485955705703,
+     "p_spin": 0.42105789421057893
+    },
+    "PAROXETINE": {
+     "rho": -0.1393764139738038,
+     "p_spin": 0.5007499250074993
+    },
+    "CITALOPRAM": {
+     "rho": -0.207346752259303,
+     "p_spin": 0.32786721327867213
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14439640806790272,
+     "p_spin": 0.48775122487751227
+    },
+    "VENLAFAXINE": {
+     "rho": -0.2571267697399494,
+     "p_spin": 0.17768223177682232
+    },
+    "DULOXETINE": {
+     "rho": -0.03172330868590275,
+     "p_spin": 0.846015398460154
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.502514770020314,
+     "p_spin": 0.006799320067993201
+    },
+    "NORTRIPTYLINE": {
+     "rho": -0.43441081972470563,
+     "p_spin": 0.013998600139986002
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.18154054687823168,
+     "p_spin": 0.3832616738326167
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.5866139866689827,
+     "p_spin": 0.0025997400259974
+    },
+    "VORTIOXETINE": {
+     "rho": -0.43668222389656025,
+     "p_spin": 0.0341965803419658
+    },
+    "BUPROPION": {
+     "rho": -0.5091190208057064,
+     "p_spin": 0.006999300069993001
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.5534018584418643,
+     "p_spin": 0.0029997000299970002
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "assumed calibration low": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 1,
+    "SERTRALINE": 1,
+    "PAROXETINE": 1,
+    "CITALOPRAM": 1,
+    "ESCITALOPRAM": 1,
+    "VENLAFAXINE": 1,
+    "DULOXETINE": 1,
+    "AMITRIPTYLINE": 4,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 1,
+    "MIRTAZAPINE": 5,
+    "VORTIOXETINE": 1,
+    "BUPROPION": 2,
+    "KETAMINE": 3,
+    "PSILOCIN": 6
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.2585583269911183,
+     "p_spin": 0.22137786221377861
+    },
+    "SERTRALINE": {
+     "rho": -0.1767114270842886,
+     "p_spin": 0.39616038396160386
+    },
+    "PAROXETINE": {
+     "rho": -0.14101793295514412,
+     "p_spin": 0.49555044495550443
+    },
+    "CITALOPRAM": {
+     "rho": -0.20856834778030045,
+     "p_spin": 0.32556744325567444
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14439640806790272,
+     "p_spin": 0.48775122487751227
+    },
+    "VENLAFAXINE": {
+     "rho": -0.2035101788261704,
+     "p_spin": 0.31966803319668036
+    },
+    "DULOXETINE": {
+     "rho": -0.06600433299389394,
+     "p_spin": 0.7083291670832916
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.5415676518322015,
+     "p_spin": 0.0037996200379962005
+    },
+    "NORTRIPTYLINE": {
+     "rho": -0.39997709597658976,
+     "p_spin": 0.024897510248975102
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.17058436204928573,
+     "p_spin": 0.412958704129587
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.6018075809613886,
+     "p_spin": 0.0024997500249975004
+    },
+    "VORTIOXETINE": {
+     "rho": -0.4293908256306067,
+     "p_spin": 0.0374962503749625
+    },
+    "BUPROPION": {
+     "rho": -0.5088517967854883,
+     "p_spin": 0.006999300069993001
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.5504814816494797,
+     "p_spin": 0.0029997000299970002
+    }
+   },
+   "mixed_class_cluster": true
+  },
+  "assumed calibration high": {
+   "ari": 0.28771929824561404,
+   "clusters": {
+    "FLUOXETINE": 1,
+    "SERTRALINE": 1,
+    "PAROXETINE": 1,
+    "CITALOPRAM": 1,
+    "ESCITALOPRAM": 1,
+    "VENLAFAXINE": 1,
+    "DULOXETINE": 1,
+    "AMITRIPTYLINE": 2,
+    "NORTRIPTYLINE": 7,
+    "CLOMIPRAMINE": 1,
+    "MIRTAZAPINE": 5,
+    "VORTIOXETINE": 1,
+    "BUPROPION": 3,
+    "KETAMINE": 4,
+    "PSILOCIN": 6
+   },
+   "drugs": {
+    "FLUOXETINE": {
+     "rho": -0.2585583269911183,
+     "p_spin": 0.22137786221377861
+    },
+    "SERTRALINE": {
+     "rho": -0.1767114270842886,
+     "p_spin": 0.39616038396160386
+    },
+    "PAROXETINE": {
+     "rho": -0.14101793295514412,
+     "p_spin": 0.49555044495550443
+    },
+    "CITALOPRAM": {
+     "rho": -0.20856834778030045,
+     "p_spin": 0.32556744325567444
+    },
+    "ESCITALOPRAM": {
+     "rho": -0.14439640806790272,
+     "p_spin": 0.48775122487751227
+    },
+    "VENLAFAXINE": {
+     "rho": -0.2474494427220477,
+     "p_spin": 0.17488251174882513
+    },
+    "DULOXETINE": {
+     "rho": -0.0083030320567796,
+     "p_spin": 0.9607039296070393
+    },
+    "AMITRIPTYLINE": {
+     "rho": -0.5116385615677638,
+     "p_spin": 0.006099390060993901
+    },
+    "NORTRIPTYLINE": {
+     "rho": -0.4026684236087873,
+     "p_spin": 0.024197580241975804
+    },
+    "CLOMIPRAMINE": {
+     "rho": -0.20767123856956793,
+     "p_spin": 0.3077692230776922
+    },
+    "MIRTAZAPINE": {
+     "rho": -0.5748561297793822,
+     "p_spin": 0.0025997400259974
+    },
+    "VORTIOXETINE": {
+     "rho": -0.4293908256306067,
+     "p_spin": 0.0374962503749625
+    },
+    "BUPROPION": {
+     "rho": -0.5071721029441167,
+     "p_spin": 0.0059994000599940004
+    },
+    "KETAMINE": {
+     "rho": -0.24722039356186065,
+     "p_spin": 0.11308869113088692
+    },
+    "PSILOCIN": {
+     "rho": -0.5504814816494797,
+     "p_spin": 0.0029997000299970002
+    }
+   },
+   "mixed_class_cluster": true
+  }
+ },
+ "vortioxetine_p_smash": 0.144985501449855,
+ "leave_one_target_out": {
+  "AMITRIPTYLINE": {
+   "min": -0.5620293768089089,
+   "max": -0.43338009850386394,
+   "most_influential": "H1"
+  },
+  "MIRTAZAPINE": {
+   "min": -0.5834072984263643,
+   "max": -0.5476374545771575,
+   "most_influential": "5-HT2C"
+  },
+  "BUPROPION": {
+   "min": -0.5363949582979778,
+   "max": -0.434162683134503,
+   "most_influential": "H1"
+  },
+  "PSILOCIN": {
+   "min": -0.5256105603391722,
+   "max": -0.4086427892036654,
+   "most_influential": "5-HT2C"
+  }
+ },
+ "h4_medial": {
+  "FLUOXETINE": {
+   "mean_percentile": 0.7628676470588236,
+   "p_spin_high": 0.08139186081391861
+  },
+  "SERTRALINE": {
+   "mean_percentile": 0.7573529411764706,
+   "p_spin_high": 0.07389261073892611
+  },
+  "PAROXETINE": {
+   "mean_percentile": 0.7463235294117647,
+   "p_spin_high": 0.08399160083991601
+  },
+  "CITALOPRAM": {
+   "mean_percentile": 0.7665441176470589,
+   "p_spin_high": 0.0688931106889311
+  },
+  "ESCITALOPRAM": {
+   "mean_percentile": 0.7481617647058822,
+   "p_spin_high": 0.07989201079892011
+  },
+  "VENLAFAXINE": {
+   "mean_percentile": 0.7830882352941176,
+   "p_spin_high": 0.0397960203979602
+  },
+  "DULOXETINE": {
+   "mean_percentile": 0.7481617647058824,
+   "p_spin_high": 0.04739526047395261
+  },
+  "AMITRIPTYLINE": {
+   "mean_percentile": 0.8033088235294118,
+   "p_spin_high": 0.034996500349965
+  },
+  "NORTRIPTYLINE": {
+   "mean_percentile": 0.7426470588235294,
+   "p_spin_high": 0.0580941905809419
+  },
+  "CLOMIPRAMINE": {
+   "mean_percentile": 0.8143382352941176,
+   "p_spin_high": 0.021997800219978002
+  },
+  "MIRTAZAPINE": {
+   "mean_percentile": 0.6268382352941175,
+   "p_spin_high": 0.3153684631536846
+  },
+  "VORTIOXETINE": {
+   "mean_percentile": 0.8161764705882353,
+   "p_spin_high": 0.046995300469953004
+  },
+  "BUPROPION": {
+   "mean_percentile": 0.8805147058823528,
+   "p_spin_high": 0.0045995400459954
+  },
+  "KETAMINE": {
+   "mean_percentile": 0.6507352941176471,
+   "p_spin_high": 0.13658634136586342
+  },
+  "PSILOCIN": {
+   "mean_percentile": 0.5349264705882353,
+   "p_spin_high": 0.4316568343165683
+  }
+ }
+}

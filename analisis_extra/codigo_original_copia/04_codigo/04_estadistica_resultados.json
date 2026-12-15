@@ -1,0 +1,532 @@
+{
+ "reproduction": {
+  "ari": 0.36119974473516275,
+  "drugs": {
+   "FLUOXETINE": {
+    "rho": -0.2585583269911183,
+    "p_spin": 0.22137786221377861
+   },
+   "SERTRALINE": {
+    "rho": -0.17678777680435095,
+    "p_spin": 0.394960503949605
+   },
+   "PAROXETINE": {
+    "rho": -0.139872687154209,
+    "p_spin": 0.49895010498950104
+   },
+   "CITALOPRAM": {
+    "rho": -0.20856834778030045,
+    "p_spin": 0.32556744325567444
+   },
+   "ESCITALOPRAM": {
+    "rho": -0.14439640806790272,
+    "p_spin": 0.48775122487751227
+   },
+   "VENLAFAXINE": {
+    "rho": -0.27825655476720235,
+    "p_spin": 0.1638836116388361
+   },
+   "DULOXETINE": {
+    "rho": -0.012425916940146024,
+    "p_spin": 0.9388061193880612
+   },
+   "AMITRIPTYLINE": {
+    "rho": -0.5033927918010309,
+    "p_spin": 0.0065993400659934
+   },
+   "NORTRIPTYLINE": {
+    "rho": -0.3898225832082984,
+    "p_spin": 0.029497050294970503
+   },
+   "CLOMIPRAMINE": {
+    "rho": -0.18058617537745242,
+    "p_spin": 0.3855614438556144
+   },
+   "MIRTAZAPINE": {
+    "rho": -0.5748561297793822,
+    "p_spin": 0.0025997400259974
+   },
+   "BUPROPION": {
+    "rho": -0.5107223649270156,
+    "p_spin": 0.0066993300669933005
+   },
+   "KETAMINE": {
+    "rho": -0.24722039356186065,
+    "p_spin": 0.11308869113088692
+   },
+   "PSILOCIN": {
+    "rho": -0.5504814816494797,
+    "p_spin": 0.0029997000299970002
+   }
+  }
+ },
+ "multiplicity": {
+  "FLUOXETINE": {
+   "p_spin": 0.22137786221377861,
+   "q_spin": 0.3874112588741126,
+   "p_smash": 0.21187881211878812,
+   "q_smash": 0.3707879212078792,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.22137786221377861,
+   "q_max": 0.3874112588741126
+  },
+  "SERTRALINE": {
+   "p_spin": 0.394960503949605,
+   "q_spin": 0.50267700502677,
+   "p_smash": 0.3080691930806919,
+   "q_smash": 0.3920880639208806,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.394960503949605,
+   "q_max": 0.50267700502677
+  },
+  "PAROXETINE": {
+   "p_spin": 0.49895010498950104,
+   "q_spin": 0.5373308822963858,
+   "p_smash": 0.44485551444855514,
+   "q_smash": 0.47907516940613626,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.49895010498950104,
+   "q_max": 0.5373308822963858
+  },
+  "CITALOPRAM": {
+   "p_spin": 0.32556744325567444,
+   "q_spin": 0.50267700502677,
+   "p_smash": 0.27177282271772824,
+   "q_smash": 0.3920880639208806,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.32556744325567444,
+   "q_max": 0.50267700502677
+  },
+  "ESCITALOPRAM": {
+   "p_spin": 0.48775122487751227,
+   "q_spin": 0.5373308822963858,
+   "p_smash": 0.42245775422457754,
+   "q_smash": 0.47907516940613626,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.48775122487751227,
+   "q_max": 0.5373308822963858
+  },
+  "VENLAFAXINE": {
+   "p_spin": 0.1638836116388361,
+   "q_spin": 0.3277672232776722,
+   "p_smash": 0.1680831916808319,
+   "q_smash": 0.3361663833616638,
+   "q_spin_adult+adolescent_28": 0.5735926407359264,
+   "p_max(spin,smash)": 0.1680831916808319,
+   "q_max": 0.3361663833616638
+  },
+  "DULOXETINE": {
+   "p_spin": 0.9388061193880612,
+   "q_spin": 0.9388061193880611,
+   "p_smash": 0.9275072492750724,
+   "q_smash": 0.9275072492750726,
+   "q_spin_adult+adolescent_28": 0.9735767164024338,
+   "p_max(spin,smash)": 0.9388061193880612,
+   "q_max": 0.9388061193880611
+  },
+  "AMITRIPTYLINE": {
+   "p_spin": 0.0065993400659934,
+   "q_spin": 0.02344765523447655,
+   "p_smash": 0.06319368063193681,
+   "q_smash": 0.22117788221177884,
+   "q_spin_adult+adolescent_28": 0.0468953104689531,
+   "p_max(spin,smash)": 0.06319368063193681,
+   "q_max": 0.29490384294903843
+  },
+  "NORTRIPTYLINE": {
+   "p_spin": 0.029497050294970503,
+   "q_spin": 0.0825917408259174,
+   "p_smash": 0.1494850514948505,
+   "q_smash": 0.3361663833616638,
+   "q_spin_adult+adolescent_28": 0.1651834816518348,
+   "p_max(spin,smash)": 0.1494850514948505,
+   "q_max": 0.3361663833616638
+  },
+  "CLOMIPRAMINE": {
+   "p_spin": 0.3855614438556144,
+   "q_spin": 0.50267700502677,
+   "p_smash": 0.29487051294870514,
+   "q_smash": 0.3920880639208806,
+   "q_spin_adult+adolescent_28": 0.6808188746342756,
+   "p_max(spin,smash)": 0.3855614438556144,
+   "q_max": 0.50267700502677
+  },
+  "MIRTAZAPINE": {
+   "p_spin": 0.0025997400259974,
+   "q_spin": 0.020997900209979003,
+   "p_smash": 0.10888911108889111,
+   "q_smash": 0.3048895110488951,
+   "q_spin_adult+adolescent_28": 0.041995800419958006,
+   "p_max(spin,smash)": 0.10888911108889111,
+   "q_max": 0.3166483351664834
+  },
+  "BUPROPION": {
+   "p_spin": 0.0066993300669933005,
+   "q_spin": 0.02344765523447655,
+   "p_smash": 9.999000099990002e-05,
+   "q_smash": 0.0013998600139986002,
+   "q_spin_adult+adolescent_28": 0.0468953104689531,
+   "p_max(spin,smash)": 0.0066993300669933005,
+   "q_max": 0.0937906209379062
+  },
+  "KETAMINE": {
+   "p_spin": 0.11308869113088692,
+   "q_spin": 0.26387361263873615,
+   "p_smash": 0.028397160283971604,
+   "q_smash": 0.172649401726494,
+   "q_spin_adult+adolescent_28": 0.5277472252774723,
+   "p_max(spin,smash)": 0.11308869113088692,
+   "q_max": 0.3166483351664834
+  },
+  "PSILOCIN": {
+   "p_spin": 0.0029997000299970002,
+   "q_spin": 0.020997900209979003,
+   "p_smash": 0.036996300369963,
+   "q_smash": 0.172649401726494,
+   "q_spin_adult+adolescent_28": 0.041995800419958006,
+   "p_max(spin,smash)": 0.036996300369963,
+   "q_max": 0.258974102589741
+  }
+ },
+ "effective_tests": {
+  "nyholt": 8.141444416018963,
+  "li_ji": 5.000000000000002,
+  "eigenvalues": [
+   0.0005373344769382677,
+   0.0022372460300284906,
+   0.003975898646621775,
+   0.005507092845918106,
+   0.022747721651547165,
+   0.035887012693205655,
+   0.05149010582859801,
+   0.08962272267427357,
+   0.1880284244117169,
+   0.2579282207169507,
+   0.5762543549144246,
+   0.9483946249123703,
+   2.3838903264364046,
+   9.433498913761003
+  ]
+ },
+ "smash_surrogates_of_action_maps_p": {
+  "FLUOXETINE": 0.23595280943811237,
+  "SERTRALINE": 0.45570885822835433,
+  "PAROXETINE": 0.563887222555489,
+  "CITALOPRAM": 0.3603279344131174,
+  "ESCITALOPRAM": 0.55248950209958,
+  "VENLAFAXINE": 0.1907618476304739,
+  "DULOXETINE": 0.9612077584483103,
+  "AMITRIPTYLINE": 0.0005998800239952009,
+  "NORTRIPTYLINE": 0.02419516096780644,
+  "CLOMIPRAMINE": 0.4427114577084583,
+  "MIRTAZAPINE": 0.0001999600079984003,
+  "BUPROPION": 0.0001999600079984003,
+  "KETAMINE": 0.23735252949410118,
+  "PSILOCIN": 0.0001999600079984003
+ },
+ "smash_action_maps_q": {
+  "FLUOXETINE": 0.41536692661467706,
+  "SERTRALINE": 0.5799930922906328,
+  "PAROXETINE": 0.607263162752065,
+  "CITALOPRAM": 0.5605101201981826,
+  "ESCITALOPRAM": 0.607263162752065,
+  "VENLAFAXINE": 0.41536692661467706,
+  "DULOXETINE": 0.9612077584483103,
+  "AMITRIPTYLINE": 0.0020995800839832034,
+  "NORTRIPTYLINE": 0.06774645070985803,
+  "CLOMIPRAMINE": 0.5799930922906328,
+  "MIRTAZAPINE": 0.0009331467039925349,
+  "BUPROPION": 0.0009331467039925349,
+  "KETAMINE": 0.41536692661467706,
+  "PSILOCIN": 0.0009331467039925349
+ },
+ "montecarlo": {
+  "n_draws": 1000,
+  "n_spin_per_draw": 1000,
+  "ki_logsd_default_ln": 0.8803903793628466,
+  "n_pairs_with_3plus": 33,
+  "calibration_ranges": {
+   "SSRI": [
+    0.7,
+    0.9
+   ],
+   "SNRI": [
+    0.6,
+    0.9
+   ],
+   "TCA": [
+    0.6,
+    0.9
+   ],
+   "MIRTAZAPINE": [
+    0.5,
+    0.95
+   ],
+   "BUPROPION": [
+    0.1,
+    0.4
+   ],
+   "KETAMINE": [
+    0.3,
+    0.8
+   ],
+   "PSILOCIN": [
+    0.4,
+    0.75
+   ]
+  },
+  "enigma_se_median": 0.046224851958623636,
+  "alignment": [
+   {
+    "drug": "Fluoxetine",
+    "rho_primary": -0.259,
+    "rho_mc_median": -0.217,
+    "rho_mc_2.5": -0.443,
+    "rho_mc_97.5": -0.01,
+    "prop_rho_neg": 0.98,
+    "prop_p_spin_lt_0.05": 0.173,
+    "prop_q_spin_lt_0.05": 0.061
+   },
+   {
+    "drug": "Sertraline",
+    "rho_primary": -0.177,
+    "rho_mc_median": -0.138,
+    "rho_mc_2.5": -0.315,
+    "rho_mc_97.5": 0.027,
+    "prop_rho_neg": 0.933,
+    "prop_p_spin_lt_0.05": 0.013,
+    "prop_q_spin_lt_0.05": 0.001
+   },
+   {
+    "drug": "Paroxetine",
+    "rho_primary": -0.14,
+    "rho_mc_median": -0.102,
+    "rho_mc_2.5": -0.263,
+    "rho_mc_97.5": 0.056,
+    "prop_rho_neg": 0.884,
+    "prop_p_spin_lt_0.05": 0.001,
+    "prop_q_spin_lt_0.05": 0.0
+   },
+   {
+    "drug": "Citalopram",
+    "rho_primary": -0.209,
+    "rho_mc_median": -0.186,
+    "rho_mc_2.5": -0.447,
+    "rho_mc_97.5": 0.014,
+    "prop_rho_neg": 0.969,
+    "prop_p_spin_lt_0.05": 0.127,
+    "prop_q_spin_lt_0.05": 0.05
+   },
+   {
+    "drug": "Escitalopram",
+    "rho_primary": -0.144,
+    "rho_mc_median": -0.109,
+    "rho_mc_2.5": -0.266,
+    "rho_mc_97.5": 0.053,
+    "prop_rho_neg": 0.899,
+    "prop_p_spin_lt_0.05": 0.001,
+    "prop_q_spin_lt_0.05": 0.0
+   },
+   {
+    "drug": "Venlafaxine",
+    "rho_primary": -0.278,
+    "rho_mc_median": -0.207,
+    "rho_mc_2.5": -0.414,
+    "rho_mc_97.5": -0.005,
+    "prop_rho_neg": 0.978,
+    "prop_p_spin_lt_0.05": 0.145,
+    "prop_q_spin_lt_0.05": 0.047
+   },
+   {
+    "drug": "Duloxetine",
+    "rho_primary": -0.012,
+    "rho_mc_median": -0.066,
+    "rho_mc_2.5": -0.312,
+    "rho_mc_97.5": 0.138,
+    "prop_rho_neg": 0.712,
+    "prop_p_spin_lt_0.05": 0.026,
+    "prop_q_spin_lt_0.05": 0.004
+   },
+   {
+    "drug": "Amitriptyline",
+    "rho_primary": -0.503,
+    "rho_mc_median": -0.385,
+    "rho_mc_2.5": -0.53,
+    "rho_mc_97.5": -0.219,
+    "prop_rho_neg": 1.0,
+    "prop_p_spin_lt_0.05": 0.792,
+    "prop_q_spin_lt_0.05": 0.32
+   },
+   {
+    "drug": "Nortriptyline",
+    "rho_primary": -0.39,
+    "rho_mc_median": -0.278,
+    "rho_mc_2.5": -0.467,
+    "rho_mc_97.5": -0.019,
+    "prop_rho_neg": 0.981,
+    "prop_p_spin_lt_0.05": 0.376,
+    "prop_q_spin_lt_0.05": 0.119
+   },
+   {
+    "drug": "Clomipramine",
+    "rho_primary": -0.181,
+    "rho_mc_median": -0.149,
+    "rho_mc_2.5": -0.357,
+    "rho_mc_97.5": 0.033,
+    "prop_rho_neg": 0.937,
+    "prop_p_spin_lt_0.05": 0.034,
+    "prop_q_spin_lt_0.05": 0.008
+   },
+   {
+    "drug": "Mirtazapine",
+    "rho_primary": -0.575,
+    "rho_mc_median": -0.412,
+    "rho_mc_2.5": -0.565,
+    "rho_mc_97.5": -0.231,
+    "prop_rho_neg": 1.0,
+    "prop_p_spin_lt_0.05": 0.851,
+    "prop_q_spin_lt_0.05": 0.333
+   },
+   {
+    "drug": "Bupropion",
+    "rho_primary": -0.511,
+    "rho_mc_median": -0.364,
+    "rho_mc_2.5": -0.539,
+    "rho_mc_97.5": -0.183,
+    "prop_rho_neg": 1.0,
+    "prop_p_spin_lt_0.05": 0.712,
+    "prop_q_spin_lt_0.05": 0.238
+   },
+   {
+    "drug": "Ketamine",
+    "rho_primary": -0.247,
+    "rho_mc_median": -0.183,
+    "rho_mc_2.5": -0.345,
+    "rho_mc_97.5": -0.019,
+    "prop_rho_neg": 0.985,
+    "prop_p_spin_lt_0.05": 0.11,
+    "prop_q_spin_lt_0.05": 0.019
+   },
+   {
+    "drug": "Psilocin",
+    "rho_primary": -0.55,
+    "rho_mc_median": -0.397,
+    "rho_mc_2.5": -0.541,
+    "rho_mc_97.5": -0.148,
+    "prop_rho_neg": 0.999,
+    "prop_p_spin_lt_0.05": 0.773,
+    "prop_q_spin_lt_0.05": 0.314
+   }
+  ],
+  "consensus": {
+   "p_ami_mirt_k6": 0.181,
+   "p_ami_mirt_by_k": {
+    "4": 0.676,
+    "5": 0.331,
+    "7": 0.068,
+    "8": 0.016
+   },
+   "min_pairwise_coassign_SSRIs": 0.735,
+   "min_pairwise_coassign_SERT_cluster(8 drugs)": 0.585,
+   "ari_mc_median": 0.30312699425654116,
+   "ari_mc_2.5_97.5": [
+    0.12890874282067646,
+    0.49524564183835185
+   ],
+   "primary_ari": 0.36119974473516275
+  }
+ },
+ "k_sensitivity_primary": {
+  "3": {
+   "ari": 0.13091078499883532,
+   "ami_with_mirt": true
+  },
+  "4": {
+   "ari": 0.2222222222222222,
+   "ami_with_mirt": true
+  },
+  "5": {
+   "ari": 0.24627277747101048,
+   "ami_with_mirt": true
+  },
+  "6": {
+   "ari": 0.36119974473516275,
+   "ami_with_mirt": true
+  },
+  "7": {
+   "ari": 0.37813211845102507,
+   "ami_with_mirt": false
+  },
+  "8": {
+   "ari": 0.4497354497354497,
+   "ami_with_mirt": false
+  },
+  "9": {
+   "ari": 0.3742632612966601,
+   "ami_with_mirt": false
+  }
+ },
+ "efficacy_n11": {
+  "n": 11,
+  "rho": 0.1412304347492436,
+  "p_perm_two_sided": 0.6811831881681183,
+  "ci95_bonett_wright": [
+   -0.5036843275345008,
+   0.6850627728459415
+  ],
+  "kendall_tau": 0.03669879217087869,
+  "BF10_kendall_two_sided": 0.2550548696490515,
+  "BF+0_kendall_one_sided": 0.2868012573939339,
+  "leave_one_out_range": [
+   -0.12158110873601292,
+   0.3039527718400323
+  ],
+  "mc_rho_median_2.5_97.5": [
+   0.15034207570080774,
+   -0.2004561009344103,
+   0.487586686420574
+  ]
+ },
+ "h3_weight_n10": {
+  "n": 10,
+  "rho": 0.6848484848484848,
+  "p_perm_two_sided": 0.03460965390346096,
+  "ci95_bonett_wright": [
+   0.015084651104068479,
+   0.9303909473703362
+  ],
+  "kendall_tau": 0.5555555555555555,
+  "BF10_kendall_two_sided": 3.199303375073702,
+  "BF+0_kendall_one_sided": 6.316916692754139,
+  "leave_one_out_range": [
+   0.5666666666666667,
+   0.7833333333333333
+  ],
+  "mc_rho_ki_calib_ahba_and_weight_se_median_2.5_97.5": [
+   0.6727272727272726,
+   0.3936363636363636,
+   0.8787878787878788
+  ],
+  "mc_rho_ki_calib_only_median_2.5_97.5": [
+   0.6848484848484848,
+   0.4784848484848484,
+   0.8545454545454544
+  ]
+ },
+ "h3_without_mirtazapine": {
+  "n": 9,
+  "rho": 0.5666666666666667,
+  "p_perm_two_sided": 0.11946880531194688,
+  "ci95_bonett_wright": [
+   -0.21595858554649072,
+   0.9059780810700472
+  ],
+  "kendall_tau": 0.4444444444444444,
+  "BF10_kendall_two_sided": 1.1170618560858807,
+  "BF+0_kendall_one_sided": 2.1273288118239244,
+  "leave_one_out_range": [
+   0.38095238095238104,
+   0.6904761904761906
+  ]
+ }
+}

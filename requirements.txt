@@ -1,0 +1,10 @@
+# Main analysis environment: Python 3.13.12 (versions used by the authors).
+# Install with: pip install -r requirements.txt
+brainsmash==0.11.0
+matplotlib==3.11.2
+nibabel==5.4.2
+nilearn==0.14.1
+numpy==2.4.6
+pillow==13.0.0
+scikit-learn==1.9.1
+scipy==1.18.1

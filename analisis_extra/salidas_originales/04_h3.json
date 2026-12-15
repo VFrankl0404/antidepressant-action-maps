@@ -1,0 +1,112 @@
+{
+ "n": 10,
+ "rho": 0.6848484848484848,
+ "p": 0.028882797506732765,
+ "ci": [
+  -0.0125,
+  0.9999999999999999
+ ],
+ "rho_without_mirtazapine": 0.5666666666666667,
+ "drugs": [
+  {
+   "drug": "fluoxetine",
+   "h1_occupancy": 0.0045142055436651896,
+   "weight_kg": -0.81,
+   "weight_ci": [
+    -1.04,
+    -0.57
+   ]
+  },
+  {
+   "drug": "sertraline",
+   "h1_occupancy": 0.00046817093180542694,
+   "weight_kg": -0.76,
+   "weight_ci": [
+    -1.07,
+    -0.46
+   ]
+  },
+  {
+   "drug": "citalopram",
+   "h1_occupancy": 0.03991003517100035,
+   "weight_kg": -0.65,
+   "weight_ci": [
+    -1.05,
+    -0.25
+   ]
+  },
+  {
+   "drug": "escitalopram",
+   "h1_occupancy": 0.00335583223752705,
+   "weight_kg": -0.19,
+   "weight_ci": [
+    -0.52,
+    0.14
+   ]
+  },
+  {
+   "drug": "duloxetine",
+   "h1_occupancy": 0.0036589876419203483,
+   "weight_kg": -0.63,
+   "weight_ci": [
+    -0.79,
+    -0.46
+   ]
+  },
+  {
+   "drug": "amitriptyline",
+   "h1_occupancy": 0.9856635172046262,
+   "weight_kg": 1.6,
+   "weight_ci": [
+    1.28,
+    1.93
+   ]
+  },
+  {
+   "drug": "nortriptyline",
+   "h1_occupancy": 0.8412219039881889,
+   "weight_kg": 1.25,
+   "weight_ci": [
+    -0.1,
+    2.6
+   ]
+  },
+  {
+   "drug": "clomipramine",
+   "h1_occupancy": 0.038119170976217996,
+   "weight_kg": 0.2,
+   "weight_ci": [
+    -0.98,
+    1.37
+   ]
+  },
+  {
+   "drug": "mirtazapine",
+   "h1_occupancy": 0.8,
+   "weight_kg": 0.87,
+   "weight_ci": [
+    0.53,
+    1.21
+   ]
+  },
+  {
+   "drug": "bupropion",
+   "h1_occupancy": 0.03574686377413296,
+   "weight_kg": -0.79,
+   "weight_ci": [
+    -1.22,
+    -0.35
+   ]
+  }
+ ],
+ "excluded_no_h1_ki": [
+  "paroxetine",
+  "venlafaxine",
+  "ketamine",
+  "psilocin"
+ ],
+ "not_in_nma": [
+  "ketamine",
+  "psilocin"
+ ]
+}

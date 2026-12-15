@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these derived data, please cite the article and this repository."
+title: "Receptor-weighted action maps of antidepressants largely reproduce single target distributions (code and derived results)"
+type: software
+authors:
+  - family-names: "Virto-Farfán"
+    given-names: "Carlos Hesed"
+    orcid: "https://orcid.org/0000-0002-5096-6941"
+    affiliation: "Centro de Investigación en Neurociencias (CENEURO) and Círculo de Investigación en Neurociencias (CIN), Universidad Andina del Cusco, Cusco, Peru"
+  - family-names: "Váscones-Román"
+    given-names: "Fritz Fidel"
+    orcid: "https://orcid.org/0000-0001-9564-0710"
+    affiliation: "Centro de Investigación en Neurociencias (CENEURO) and Círculo de Investigación en Neurociencias (CIN), Universidad Andina del Cusco, Cusco, Peru"
+  - family-names: "Virto Concha"
+    given-names: "Carlos Alberto"
+    orcid: "https://orcid.org/0000-0002-4390-3272"
+    affiliation: "Universidad Andina del Cusco, Cusco, Peru"
+  - family-names: "Tafet"
+    given-names: "Gustavo E."
+    orcid: "https://orcid.org/0000-0002-7652-4789"
+    affiliation: "Department of Psychiatry and Behavioral Sciences, Texas A&M University, College Station, TX, USA"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/VFrankl0404/antidepressant-action-maps"
+# The article reference and the Zenodo DOI will be added on publication / deposit (not yet published).
