@@ -1,0 +1,33 @@
+{
+ "fig": {
+  "Figure1": {
+   "width_mm": 180.8,
+   "height_mm": 147.7,
+   "dpi": 600
+  },
+  "Figure2": {
+   "width_mm": 182.2,
+   "height_mm": 110.0,
+   "dpi": 600
+  },
+  "Figure3": {
+   "width_mm": 180.6,
+   "height_mm": 112.6,
+   "dpi": 600
+  }
+ },
+ "fig2": {
+  "merge_heights_near_cut": [
+   0.245,
+   0.253,
+   0.291,
+   0.42,
+   0.53,
+   0.677
+  ],
+  "coassign_bupropion_with_SERT_block_mean": 0.359,
+  "coassign_bupropion_with_SERT_block_min": 0.278,
+  "coassign_bupropion_with_SERT_block_max": 0.398,
+  "coassign_mirtazapine_amitriptyline": 0.181
+ }
+}
