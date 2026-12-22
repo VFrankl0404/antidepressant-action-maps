@@ -2,7 +2,7 @@
 
 Code and derived results for the manuscript:
 
-> Virto-Farfán CH, Váscones-Román FF, Virto Concha CA, Tafet GE. Receptor-weighted action maps of antidepressants largely reproduce single target distributions.
+> Virto-Farfán CH, Váscones-Román FF, Tafet GE. Receptor-weighted action maps of antidepressants largely reproduce single target distributions.
 
 **Status:** Manuscript submitted to *Nature Mental Health*; under review. The article reference and the Zenodo DOI will be added on publication.
 
